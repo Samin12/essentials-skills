@@ -7,13 +7,13 @@ A curated pack of essential Claude Code skills, maintained by [AI-Essentials](ht
 Install the whole pack:
 
 ```bash
-npx skills add AI-Essentials/essentials-skills
+npx skills add Samin12/essentials-skills
 ```
 
 Or install a single skill:
 
 ```bash
-npx skills add AI-Essentials/essentials-skills --skill teach
+npx skills add Samin12/essentials-skills --skill teach
 ```
 
 ## Skills
